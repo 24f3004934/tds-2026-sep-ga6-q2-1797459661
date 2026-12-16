@@ -1,1 +1,5 @@
-Automated AI agent instructions for extracting exact revenue values from the interactive chart and outputting report.json.
+1. In your GA6 course session, select Open your chart while the window is active.
+2. Read the Assignment ID displayed above the chart.
+3. Click each visible date button D01 through D12. Use the revealed digits beside the date and USD label, rather than estimating from the plotted point.
+4. Capture the tooltip area after selecting each date and verify every digit against a second pass. Transcribe the numbers as integers and associate them with their date buttons.
+5. Write an object with the assignment ID under assignment and the date-to-integer mapping under values. Commit the JSON, README and these instructions together. Submit the commit-specific file URL.
